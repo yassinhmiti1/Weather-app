@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Stack+Sans+Text:wght@200..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Montserrat';
+}
+
+main{
+  padding: 15px;
+  background-color: #0f1524;
+  color: ghostwhite;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+input{
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #1c2848;
+  color: #d4dbe9;
+  outlin: none;
+}
+
+img{
+  width: 300px;
+  height: 300px;
+}
+
+header{
+  width: 100%;
+}
+#search-btn{
+  padding: 7px 20px;
+  border-radius: 5px;
+  background-color: #256cf9;
+  color: #b9c7e2;
+  border: none;
+}
